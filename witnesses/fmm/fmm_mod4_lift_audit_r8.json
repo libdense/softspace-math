@@ -1,0 +1,169 @@
+{
+  "tensors_audited": 18,
+  "ternary_mod4_liftable_count": 12,
+  "ternary_mod4_obstructed_count": 6,
+  "results": [
+    {
+      "file": "fmm_345_f2_zeroseed_sm86.json",
+      "format": "3x4x5",
+      "rank": 51,
+      "xor_cost": 340,
+      "support_vars": 493,
+      "mod4_equations": 629,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_444_f2_zeroseed_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 477,
+      "support_vars": 624,
+      "mod4_equations": 1656,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_445_f2_zeroseed_sm86.json",
+      "format": "4x4x5",
+      "rank": 68,
+      "xor_cost": 502,
+      "support_vars": 706,
+      "mod4_equations": 1080,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r2_345_f2_sm86.json",
+      "format": "3x4x5",
+      "rank": 50,
+      "xor_cost": 327,
+      "support_vars": 477,
+      "mod4_equations": 667,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r2_444_f2_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 373,
+      "support_vars": 520,
+      "mod4_equations": 963,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r2_445_f2_sm86.json",
+      "format": "4x4x5",
+      "rank": 66,
+      "xor_cost": 559,
+      "support_vars": 757,
+      "mod4_equations": 1428,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r3_345_f2_sm86.json",
+      "format": "3x4x5",
+      "rank": 48,
+      "xor_cost": 295,
+      "support_vars": 439,
+      "mod4_equations": 551,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r3_444_f2_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 369,
+      "support_vars": 516,
+      "mod4_equations": 901,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r3_445_f2_sm86.json",
+      "format": "4x4x5",
+      "rank": 63,
+      "xor_cost": 574,
+      "support_vars": 763,
+      "mod4_equations": 1533,
+      "ternary_mod4_liftable": false
+    },
+    {
+      "file": "fmm_r4_345_f2_sm86.json",
+      "format": "3x4x5",
+      "rank": 49,
+      "xor_cost": 346,
+      "support_vars": 493,
+      "mod4_equations": 696,
+      "ternary_mod4_liftable": false
+    },
+    {
+      "file": "fmm_r4_444_f2_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 337,
+      "support_vars": 484,
+      "mod4_equations": 778,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r4_445_f2_sm86.json",
+      "format": "4x4x5",
+      "rank": 66,
+      "xor_cost": 511,
+      "support_vars": 709,
+      "mod4_equations": 1266,
+      "ternary_mod4_liftable": false
+    },
+    {
+      "file": "fmm_r5_345_f2_sm86.json",
+      "format": "3x4x5",
+      "rank": 50,
+      "xor_cost": 334,
+      "support_vars": 484,
+      "mod4_equations": 806,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r5_444_f2_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 333,
+      "support_vars": 480,
+      "mod4_equations": 780,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r5_445_f2_sm86.json",
+      "format": "4x4x5",
+      "rank": 65,
+      "xor_cost": 547,
+      "support_vars": 742,
+      "mod4_equations": 1540,
+      "ternary_mod4_liftable": false
+    },
+    {
+      "file": "fmm_r6_345_f2_sm86.json",
+      "format": "3x4x5",
+      "rank": 48,
+      "xor_cost": 385,
+      "support_vars": 529,
+      "mod4_equations": 909,
+      "ternary_mod4_liftable": false
+    },
+    {
+      "file": "fmm_r6_444_f2_sm86.json",
+      "format": "4x4x4",
+      "rank": 49,
+      "xor_cost": 315,
+      "support_vars": 462,
+      "mod4_equations": 632,
+      "ternary_mod4_liftable": true
+    },
+    {
+      "file": "fmm_r6_445_f2_sm86.json",
+      "format": "4x4x5",
+      "rank": 64,
+      "xor_cost": 571,
+      "support_vars": 763,
+      "mod4_equations": 1699,
+      "ternary_mod4_liftable": false
+    }
+  ]
+}

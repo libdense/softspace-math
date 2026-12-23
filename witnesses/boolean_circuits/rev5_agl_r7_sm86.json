@@ -1,0 +1,13 @@
+{
+  "total_anf_evals": 9523096069,
+  "t_hot_gpu_sec": 47.559164, "t_hot_wall_sec": 47.559141,
+  "hot_disk_write_bytes_delta": 0,
+  "phase_cert": {"clean": 1984, "repaired": 40, "quarantined": 24},
+  "signed_off": 1,
+  "targets": [
+    {"name": "GF32_x5", "prior_tc": 11, "best_solved_tc": 0, "min_nonlin": 18, "gates": []},
+    {"name": "GF32_x7", "prior_tc": 11, "best_solved_tc": 0, "min_nonlin": 3, "gates": []},
+    {"name": "hwb5", "prior_tc": 8, "best_solved_tc": 0, "min_nonlin": 2, "gates": []},
+    {"name": "Keccak_chi5", "prior_tc": 7, "best_solved_tc": 7, "min_nonlin": 0, "gates": [[16,40,4],[4,34,1],[48,17,12],[40,35,20],[24,57,4],[44,40,2],[7,9,16]]}
+  ]
+}

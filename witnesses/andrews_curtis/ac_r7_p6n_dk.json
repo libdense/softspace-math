@@ -1,0 +1,13 @@
+{
+  "total_wall_sec": 36.7797,
+  "hot_disk_write_bytes_delta": 0,
+  "tasks_total": 6, "tasks_solved": 0,
+  "items": [
+    {"name": "OQ82_P6_4", "start": ["XyyyyxYYYYY","XyxxYXX"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 28085840, "sec": 15.8877, "moves": []},
+    {"name": "OQ82_P6_5", "start": ["XyyyyyxYYYYYY","XyxxYXX"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 34460984, "sec": 12.3143, "moves": []},
+    {"name": "OQ81_D5", "start": ["YYYYYXyxYX","yXYxxyX"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 14843904, "sec": 32.2357, "moves": []},
+    {"name": "OQ81_D6", "start": ["YYYYYYXyxYX","yXYxxyX"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 18907136, "sec": 36.7731, "moves": []},
+    {"name": "OQ81_P2_3_P6_3", "start": ["XyyyxYYYY","XXyyxYY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 24553836, "sec": 10.5001, "moves": []},
+    {"name": "OQ81_P6_4_AK4", "start": ["XyyyyxYYYYY","XyxxYXX"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 18612224, "sec": 34.4125, "moves": []}
+  ]
+}

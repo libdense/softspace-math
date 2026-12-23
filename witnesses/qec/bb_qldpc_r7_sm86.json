@@ -1,0 +1,13 @@
+{
+  "candidates_total": 8192,
+  "phase_cert": {"clean": 7936, "repaired": 160, "quarantined": 96},
+  "signed_off": 1,
+  "t_hot_gpu_sec": 0.051191, "t_hot_wall_sec": 0.051201,
+  "hot_disk_write_bytes_delta": 0,
+  "best_codes": [
+    {"n": 72, "l": 6, "m": 6, "k": 8, "d_isd_upper": 6, "kd2_over_n": 4.0000, "a_exp": [24,3,1], "b_exp": [5,0,12]},
+    {"n": 90, "l": 9, "m": 5, "k": 8, "d_isd_upper": 8, "kd2_over_n": 5.6889, "a_exp": [0,24,18], "b_exp": [0,4,42]},
+    {"n": 108, "l": 9, "m": 6, "k": 8, "d_isd_upper": 10, "kd2_over_n": 7.4074, "a_exp": [18,1,5], "b_exp": [3,24,48]},
+    {"n": 144, "l": 12, "m": 6, "k": 12, "d_isd_upper": 12, "kd2_over_n": 12.0000, "a_exp": [18,5,4], "b_exp": [3,30,60]}
+  ]
+}

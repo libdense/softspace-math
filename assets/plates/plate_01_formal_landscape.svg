@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="softspace-math formal verification landscape">
+  <rect x="0" y="0" width="960" height="440" fill="#FAF7F0" stroke="#AFA58E" stroke-width="1.2"/>
+  <rect x="0" y="0" width="960" height="58" fill="#1C1A16"/>
+  <text x="28" y="25" fill="#C5A869" font-family="DejaVu Sans,Liberation Sans,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">AQUARIUS LAB · SOFTSPACE-MATH · PURE-KERNEL LEAN 4.37.1 FORMAL LANDSCAPE</text>
+  <text x="28" y="46" fill="#F4EFE2" font-family="TeX Gyre Pagella,Palatino,Georgia,serif" font-size="18.5" font-weight="700">47 Standalone Lean 4.37.1 Modules · 1,548 Declarations · 0 Sorry · 0 Custom Axioms</text>
+
+  <!-- Summary KPI Ribbon -->
+  <g transform="translate(28,74)">
+    <rect x="0" y="0" width="214" height="60" rx="4" fill="#FFFFFF" stroke="#C6BEAA" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="60" rx="2" fill="#2F4F45"/>
+    <text x="12" y="20" fill="#645F55" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="700">ANDREWS-CURTIS</text>
+    <text x="12" y="40" fill="#1C1A16" font-family="TeX Gyre Pagella,serif" font-size="15.2" font-weight="700">28/28 + D(4) + P6(3)</text>
+    <text x="12" y="53" fill="#2F4F45" font-family="DejaVu Sans Mono,monospace" font-size="8.2">8 modules · 349 decls · AK(3) >= 25</text>
+
+    <rect x="230" y="0" width="214" height="60" rx="4" fill="#FFFFFF" stroke="#C6BEAA" stroke-width="1"/>
+    <rect x="230" y="0" width="4" height="60" rx="2" fill="#AA7323"/>
+    <text x="242" y="20" fill="#645F55" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="700">RAMSEY &amp; KANAMORI-MCALOON</text>
+    <text x="242" y="40" fill="#1C1A16" font-family="TeX Gyre Pagella,serif" font-size="15.2" font-weight="700">179 &lt;= g(4,5) &lt;= 189</text>
+    <text x="242" y="53" fill="#AA7323" font-family="DejaVu Sans Mono,monospace" font-size="8.2">3 modules · 103 decls · 37.5M tuples</text>
+
+    <rect x="460" y="0" width="214" height="60" rx="4" fill="#FFFFFF" stroke="#C6BEAA" stroke-width="1"/>
+    <rect x="460" y="0" width="4" height="60" rx="2" fill="#2B5591"/>
+    <text x="472" y="20" fill="#645F55" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="700">EXACT Z MATRIX MULTIPLICATION</text>
+    <text x="472" y="40" fill="#1C1A16" font-family="TeX Gyre Pagella,serif" font-size="15.2" font-weight="700">&lt;3,4,5&gt;=48 · &lt;4,4,4&gt;=49</text>
+    <text x="472" y="53" fill="#2B5591" font-family="DejaVu Sans Mono,monospace" font-size="8.2">123.80B GPU flips · exact {-1,0,+1} Z</text>
+
+    <rect x="690" y="0" width="214" height="60" rx="4" fill="#FFFFFF" stroke="#C6BEAA" stroke-width="1"/>
+    <rect x="690" y="0" width="4" height="60" rx="2" fill="#9E4238"/>
+    <text x="702" y="20" fill="#645F55" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="700">QUANTUM ERROR CORRECTION</text>
+    <text x="702" y="40" fill="#1C1A16" font-family="TeX Gyre Pagella,serif" font-size="15.2" font-weight="700">[[128,16,12]] · [[90,8,10]]</text>
+    <text x="702" y="53" fill="#9E4238" font-family="DejaVu Sans Mono,monospace" font-size="8.2">10 modules · 104 decls · 35 exact</text>
+  </g>
+
+  <!-- Horizontal Bar Chart: Lean 4.37.1 Declarations by Topic -->
+  <text x="28" y="160" fill="#1C1A16" font-family="TeX Gyre Pagella,serif" font-size="13.5" font-weight="700">Verified Pure-Kernel Lean 4.37.1 Declarations by Topic Directory (-DwarningAsError=true, Zero Mathlib)</text>
+  <line x1="28" y1="168" x2="932" y2="168" stroke="#C6BEAA" stroke-width="0.9"/>
+
+  <g transform="translate(28,180)" font-family="DejaVu Sans,sans-serif" font-size="11">
+    <!-- Row 1: search_and_qmc (651) -->
+    <text x="0" y="16" fill="#1C1A16" font-weight="700">search geometry, stopping &amp; bijections</text>
+    <rect x="260" y="3" width="520" height="19" rx="2" fill="#2B5591"/>
+    <text x="790" y="16" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">651 decls (1 file)</text>
+
+    <!-- Row 2: andrews_curtis (349) -->
+    <text x="0" y="48" fill="#1C1A16" font-weight="700">andrews-curtis conjecture</text>
+    <rect x="260" y="35" width="279" height="19" rx="2" fill="#2F4F45"/>
+    <text x="549" y="48" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">349 decls (8 files)</text>
+
+    <!-- Row 3: physics_and_atlas (288) -->
+    <text x="0" y="80" fill="#1C1A16" font-weight="700">gauge theory, algebra &amp; geometry atlas</text>
+    <rect x="260" y="67" width="230" height="19" rx="2" fill="#7D6A3E"/>
+    <text x="500" y="80" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">288 decls (21 files)</text>
+
+    <!-- Row 4: qec (104) -->
+    <text x="0" y="112" fill="#1C1A16" font-weight="700">quantum error correction &amp; happy</text>
+    <rect x="260" y="99" width="84" height="19" rx="2" fill="#9E4238"/>
+    <text x="354" y="112" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">104 decls (10 files)</text>
+
+    <!-- Row 5: ramsey (103) -->
+    <text x="0" y="144" fill="#1C1A16" font-weight="700">kanamori-mcaloon &amp; paris-harrington</text>
+    <rect x="260" y="131" width="83" height="19" rx="2" fill="#AA7323"/>
+    <text x="353" y="144" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">103 decls (3 files)</text>
+
+    <!-- Row 6: fmm (30) -->
+    <text x="0" y="176" fill="#1C1A16" font-weight="700">fast matrix multiplication (F2 &amp; Z)</text>
+    <rect x="260" y="163" width="32" height="19" rx="2" fill="#557A68"/>
+    <text x="302" y="176" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">30 decls (2 files)</text>
+
+    <!-- Row 7: conway99 (23) -->
+    <text x="0" y="208" fill="#1C1A16" font-weight="700">conway 99-graph involutions</text>
+    <rect x="260" y="195" width="26" height="19" rx="2" fill="#363229"/>
+    <text x="296" y="208" fill="#1C1A16" font-family="DejaVu Sans Mono,monospace" font-size="10.5" font-weight="700">23 decls (2 files)</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="28" y1="412" x2="932" y2="412" stroke="#C6BEAA" stroke-width="0.8"/>
+  <text x="28" y="428" fill="#645F55" font-family="DejaVu Sans Mono,monospace" font-size="9.5">Verification: lean -DwarningAsError=true (Lean 4.37.1) · 47/47 PASS · 0 sorry · 0 native_decide · 0 custom axioms · Apache-2.0</text>
+</svg>

@@ -1,0 +1,8 @@
+[
+  {"name":"P6(4)_eq_P6(4)_sig","start":["XyyyyxYYYYY","XyxxYXX"],"target":["XyyyyxYYYYY","XYxxyXX"],"solved":false,"moves_count":0,"peak":0,"evals":112631372,"sec":25.1302,"moves":[]},
+  {"name":"P6(5)_eq_P6(5)_sig","start":["XyyyyyxYYYYYY","XyxxYXX"],"target":["XyyyyyxYYYYYY","XYxxyXX"],"solved":false,"moves_count":0,"peak":0,"evals":325836148,"sec":58.3189,"moves":[]},
+  {"name":"P6(3)_eq_P2(3)","start":["XyyyxYYYY","XyxxYXX"],"target":["XyyyxYYYY","XXXYxxY"],"solved":false,"moves_count":0,"peak":0,"evals":302921608,"sec":45.0146,"moves":[]},
+  {"name":"S46_xxyyXy_triv","start":["XyyyyxYYYYY","xxyyXy"],"target":["x","y"],"solved":false,"moves_count":0,"peak":0,"evals":5927344,"sec":3.8141,"moves":[]},
+  {"name":"S46_xxyyXY_triv","start":["XyyyyxYYYYY","xxyyXY"],"target":["x","y"],"solved":false,"moves_count":0,"peak":0,"evals":5406772,"sec":3.3010,"moves":[]},
+  {"name":"S46_xyXyXY_AK4","start":["XyyyyxYYYYY","xyXyXY"],"target":["xyxYXY","xxxxYYYYY"],"solved":false,"moves_count":0,"peak":0,"evals":9792956,"sec":6.8826,"moves":[]}
+]

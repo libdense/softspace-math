@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="softspace-math 4d hypercube and coxeter lattice plate">
+  <!-- Subtle polar coordinate rings (B_4 / E_8 Coxeter projection) -->
+  <circle cx="210" cy="210" r="182" fill="none" stroke="#C6BEAA" stroke-width="0.7" stroke-dasharray="3 4"/>
+  <circle cx="210" cy="210" r="154" fill="none" stroke="#AFA58E" stroke-width="0.9"/>
+  <circle cx="210" cy="210" r="124" fill="none" stroke="#1C1A16" stroke-width="1.35"/>
+  <circle cx="210" cy="210" r="90" fill="none" stroke="#2F4F45" stroke-width="1.15"/>
+  <circle cx="210" cy="210" r="54" fill="none" stroke="#2B5591" stroke-width="1.1"/>
+
+  <!-- 8-fold orthogonal axes -->
+  <line x1="20" y1="210" x2="400" y2="210" stroke="#C6BEAA" stroke-width="0.7"/>
+  <line x1="210" y1="20" x2="210" y2="400" stroke="#C6BEAA" stroke-width="0.7"/>
+  <line x1="76" y1="76" x2="344" y2="344" stroke="#CFC7B2" stroke-width="0.65"/>
+  <line x1="344" y1="76" x2="76" y2="344" stroke="#CFC7B2" stroke-width="0.65"/>
+
+  <!-- Outer regular octagon (Coxeter B_4 / 4D hypercube Petrie polygon) -->
+  <polygon points="269,68 352,151 352,269 269,352 151,352 68,269 68,151 151,68" fill="none" stroke="#7D6A3E" stroke-width="1.1"/>
+
+  <!-- Projected 4D Tesseract: outer axis-aligned cube + 45-degree dual cube -->
+  <rect x="106" y="106" width="208" height="208" fill="rgba(47,79,69,0.05)" stroke="#1C1A16" stroke-width="1.55"/>
+  <rect x="106" y="106" width="208" height="208" fill="rgba(43,85,145,0.045)" stroke="#2B5591" stroke-width="1.25" transform="rotate(45 210 210)"/>
+
+  <!-- Inner projected 4D tesseract core + projection struts -->
+  <rect x="150" y="150" width="120" height="120" fill="none" stroke="#2F4F45" stroke-width="1.2"/>
+  <rect x="150" y="150" width="120" height="120" fill="none" stroke="#7D6A3E" stroke-width="1.0" stroke-dasharray="3.5 2.5" transform="rotate(45 210 210)"/>
+
+  <!-- 4D Tesseract hyper-edges connecting outer and inner vertices -->
+  <line x1="106" y1="106" x2="150" y2="150" stroke="#1C1A16" stroke-width="1.1"/>
+  <line x1="314" y1="106" x2="270" y2="150" stroke="#1C1A16" stroke-width="1.1"/>
+  <line x1="314" y1="314" x2="270" y2="270" stroke="#1C1A16" stroke-width="1.1"/>
+  <line x1="106" y1="314" x2="150" y2="270" stroke="#1C1A16" stroke-width="1.1"/>
+
+  <!-- Hyperbolic geodesic arcs (free-group Cayley & {5,4} HaPPY curvature) -->
+  <path d="M 56,210 Q 133,152 210,210 T 364,210" fill="none" stroke="#AA7323" stroke-width="1.2"/>
+  <path d="M 56,210 Q 133,268 210,210 T 364,210" fill="none" stroke="#2F4F45" stroke-width="1.2"/>
+  <path d="M 210,56 Q 152,133 210,210 T 210,364" fill="none" stroke="#2B5591" stroke-width="1.05" stroke-opacity="0.75"/>
+  <path d="M 210,56 Q 268,133 210,210 T 210,364" fill="none" stroke="#7D6A3E" stroke-width="1.05" stroke-opacity="0.75"/>
+
+  <!-- Central shaded octahedral crystal (Aquarius Lab signature core) -->
+  <polygon points="210,162 258,210 210,258 162,210" fill="#E9E2D2" stroke="#1C1A16" stroke-width="1.5"/>
+  <polygon points="210,162 258,210 210,210" fill="rgba(47,79,69,0.34)"/>
+  <polygon points="210,162 162,210 210,210" fill="rgba(170,115,35,0.30)"/>
+  <polygon points="210,258 258,210 210,210" fill="rgba(43,85,145,0.34)"/>
+  <polygon points="210,258 162,210 210,210" fill="rgba(54,50,41,0.28)"/>
+  <line x1="210" y1="162" x2="210" y2="258" stroke="#1C1A16" stroke-width="1.0"/>
+  <line x1="162" y1="210" x2="258" y2="210" stroke="#1C1A16" stroke-width="1.0"/>
+
+  <!-- Cardinal and diagonal lattice nodes -->
+  <circle cx="210" cy="63" r="4.0" fill="#2B5591"/>
+  <circle cx="357" cy="210" r="4.0" fill="#2F4F45"/>
+  <circle cx="210" cy="357" r="4.0" fill="#2B5591"/>
+  <circle cx="63" cy="210" r="4.0" fill="#2F4F45"/>
+  <circle cx="106" cy="106" r="3.4" fill="#1C1A16"/>
+  <circle cx="314" cy="106" r="3.4" fill="#1C1A16"/>
+  <circle cx="314" cy="314" r="3.4" fill="#1C1A16"/>
+  <circle cx="106" cy="314" r="3.4" fill="#1C1A16"/>
+  <circle cx="150" cy="150" r="2.8" fill="#AA7323"/>
+  <circle cx="270" cy="150" r="2.8" fill="#AA7323"/>
+  <circle cx="270" cy="270" r="2.8" fill="#AA7323"/>
+  <circle cx="150" cy="270" r="2.8" fill="#AA7323"/>
+  <circle cx="210" cy="210" r="6.2" fill="#FFFFFF" stroke="#1C1A16" stroke-width="2.0"/>
+</svg>

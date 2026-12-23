@@ -1,0 +1,55 @@
+{
+  "title": "softspace-math: computer-assisted proofs, constructive bounds, and pure-kernel lean 4.37.1 certificates across group theory, ramsey theory, bilinear rank, quantum error correction, and discrete geometry",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "aquarius lab",
+      "affiliation": "aquarius lab"
+    },
+    {
+      "name": "numa, merlin",
+      "affiliation": "aquarius lab"
+    }
+  ],
+  "keywords": [
+    "softspace-math",
+    "andrews-curtis conjecture",
+    "kanamori-mcaloon",
+    "fast matrix multiplication",
+    "quantum error correction",
+    "qldpc",
+    "bent functions",
+    "mutually unbiased bases",
+    "conway 99-graph",
+    "lean 4",
+    "hyperfactor-ipr",
+    "merlin tunnel",
+    "merlin funnel",
+    "aquarius lab"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/libdense/softspace-math",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/libdense/hyperfactored-ipr",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/libdense/softspace-local-ai",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.amazon.com/dp/B0H86L5Y1B",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="softspace-math mark">
+  <rect x="6" y="6" width="84" height="84" fill="none" stroke="#1C1A16" stroke-width="2"/>
+  <rect x="11" y="11" width="74" height="74" fill="none" stroke="#7D6A3E" stroke-width="0.9"/>
+  <!-- Outer 4D hypercube / B_4 octagon & concentric orbital rings -->
+  <circle cx="48" cy="48" r="30" fill="none" stroke="#2F4F45" stroke-width="1.25"/>
+  <rect x="24" y="24" width="48" height="48" fill="none" stroke="#1C1A16" stroke-width="1.4"/>
+  <rect x="24" y="24" width="48" height="48" fill="none" stroke="#2B5591" stroke-width="1.2" transform="rotate(45 48 48)"/>
+  <!-- Inner projected tesseract cube -->
+  <rect x="35" y="35" width="26" height="26" fill="none" stroke="#7D6A3E" stroke-width="1.15"/>
+  <line x1="24" y1="24" x2="35" y2="35" stroke="#1C1A16" stroke-width="1.0"/>
+  <line x1="72" y1="24" x2="61" y2="35" stroke="#1C1A16" stroke-width="1.0"/>
+  <line x1="72" y1="72" x2="61" y2="61" stroke="#1C1A16" stroke-width="1.0"/>
+  <line x1="24" y1="72" x2="35" y2="61" stroke="#1C1A16" stroke-width="1.0"/>
+  <!-- Cardinal nodes -->
+  <circle cx="48" cy="14" r="2.4" fill="#2B5591"/>
+  <circle cx="82" cy="48" r="2.4" fill="#2F4F45"/>
+  <circle cx="48" cy="82" r="2.4" fill="#2B5591"/>
+  <circle cx="14" cy="48" r="2.4" fill="#2F4F45"/>
+  <circle cx="48" cy="48" r="3.4" fill="#FFFFFF" stroke="#1C1A16" stroke-width="1.6"/>
+</svg>

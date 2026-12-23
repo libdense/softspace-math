@@ -1,0 +1,105 @@
+{
+  "organization": "aquarius lab, merlin numa",
+  "verifier": "softspace_math_verify_all",
+  "verdict": "PASS",
+  "passed": 7,
+  "total": 7,
+  "checks": {
+    "01_public_hygiene": {
+      "pass": true,
+      "info": {
+        "leaked_hits": [],
+        "total_hits": 0
+      }
+    },
+    "02_ramsey_g45_179_witness": {
+      "pass": true,
+      "info": {
+        "range": [
+          5,
+          178
+        ],
+        "pairs": 15051,
+        "regressive_ok": true,
+        "violations_clean": 0,
+        "nc_tamper_violations": 35
+      }
+    },
+    "03_fmm_exact_z_tensors": {
+      "pass": true,
+      "info": {
+        "z_lifted_tensors": {
+          "fmm_r2_345_Z_lifted_sm86.json": {
+            "format": "3x4x5",
+            "rank": 50,
+            "add_sub_cost": 327,
+            "ternary_only": true,
+            "exact_z_residual": 0
+          },
+          "fmm_r3_345_Z_lifted_sm86.json": {
+            "format": "3x4x5",
+            "rank": 48,
+            "add_sub_cost": 295,
+            "ternary_only": true,
+            "exact_z_residual": 0
+          },
+          "fmm_r4_444_Z_lifted_sm86.json": {
+            "format": "4x4x4",
+            "rank": 49,
+            "add_sub_cost": 337,
+            "ternary_only": true,
+            "exact_z_residual": 0
+          },
+          "fmm_r5_444_Z_lifted_sm86.json": {
+            "format": "4x4x4",
+            "rank": 49,
+            "add_sub_cost": 333,
+            "ternary_only": true,
+            "exact_z_residual": 0
+          },
+          "fmm_r6_444_Z_lifted_sm86.json": {
+            "format": "4x4x4",
+            "rank": 49,
+            "add_sub_cost": 315,
+            "ternary_only": true,
+            "exact_z_residual": 0
+          }
+        },
+        "nc_1bit_flip_caught": true
+      }
+    },
+    "04_qec_orthogonality": {
+      "pass": true,
+      "info": {
+        "bb_gpu_codes": 4,
+        "inv019_local_codes_verified": "19/19"
+      }
+    },
+    "05_boolean_bent8_and_circuits": {
+      "pass": true,
+      "info": {
+        "bent8_verified": "34/34",
+        "distinct_ea_hashes": 34,
+        "non_mm_count": 31,
+        "self_dual_count": 9,
+        "keccak_chi5_tc7_ok": true
+      }
+    },
+    "06_lean4_47_formal_spines": {
+      "pass": true,
+      "info": {
+        "modules_passed": 47,
+        "modules_failed": 0,
+        "total_decls": 1548,
+        "failures": []
+      }
+    },
+    "07_pdf_and_metadata": {
+      "pass": true,
+      "info": {
+        "zenodo_version": "1.0.0",
+        "pdf_bytes": 683534
+      }
+    }
+  }
+}

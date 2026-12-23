@@ -1,0 +1,24 @@
+{
+  "total_wall_sec": 66.3883,
+  "hot_disk_write_bytes_delta": 0,
+  "tasks_total": 17, "tasks_solved": 0,
+  "items": [
+    {"name": "OQ81_C5", "start": ["XXYYYYYxyyyy","XYYYXXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 15368192, "sec": 47.8003, "moves": []},
+    {"name": "S46_xxyyXy", "start": ["XyyyyxYYYYY","xxyyXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8552448, "sec": 18.7411, "moves": []},
+    {"name": "S46_xxYYXy", "start": ["XyyyyxYYYYY","xxYYXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8208384, "sec": 18.3943, "moves": []},
+    {"name": "S46_xxyyXY", "start": ["XyyyyxYYYYY","xxyyXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8208384, "sec": 18.2437, "moves": []},
+    {"name": "S46_xxYYXY", "start": ["XyyyyxYYYYY","xxYYXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 5373952, "sec": 19.2859, "moves": []},
+    {"name": "S47_xxyyyXy", "start": ["XyyyyxYYYYY","xxyyyXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8765440, "sec": 21.0174, "moves": []},
+    {"name": "S47_xxYYYXy", "start": ["XyyyyxYYYYY","xxYYYXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 11272192, "sec": 25.6581, "moves": []},
+    {"name": "S47_xxyyyXY", "start": ["XyyyyxYYYYY","xxyyyXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 11272192, "sec": 24.9003, "moves": []},
+    {"name": "S47_xxYYYXY", "start": ["XyyyyxYYYYY","xxYYYXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8765440, "sec": 19.4759, "moves": []},
+    {"name": "S47_xyxyyXy", "start": ["XyyyyxYYYYY","xyxyyXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 5292032, "sec": 18.9666, "moves": []},
+    {"name": "S47_xyxYYXy", "start": ["XyyyyxYYYYY","xyxYYXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8503296, "sec": 20.0033, "moves": []},
+    {"name": "S47_xyxyyXY", "start": ["XyyyyxYYYYY","xyxyyXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8536064, "sec": 19.3224, "moves": []},
+    {"name": "S47_xyxYYXY", "start": ["XyyyyxYYYYY","xyxYYXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 5292032, "sec": 18.9363, "moves": []},
+    {"name": "S47_xyyXyXy", "start": ["XyyyyxYYYYY","xyyXyXy"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 10387456, "sec": 23.5935, "moves": []},
+    {"name": "S47_xyyXYxY", "start": ["XyyyyxYYYYY","xyyXYxY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8503296, "sec": 19.1508, "moves": []},
+    {"name": "S47_xyyXyxY", "start": ["XyyyyxYYYYY","xyyXyxY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 8437760, "sec": 18.7260, "moves": []},
+    {"name": "S47_xyyXyXY", "start": ["XyyyyxYYYYY","xyyXyXY"], "solved": false, "class": "OPEN", "target": ["",""], "moves_count": 0, "peak": 0, "evals": 5406720, "sec": 18.5789, "moves": []}
+  ]
+}
