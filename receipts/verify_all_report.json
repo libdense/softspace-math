@@ -20,6 +20,7 @@
           178
         ],
         "pairs": 15051,
+        "four_tuples": 36890001,
         "regressive_ok": true,
         "violations_clean": 0,
         "nc_tamper_violations": 35
@@ -72,7 +73,10 @@
       "pass": true,
       "info": {
         "bb_gpu_codes": 4,
-        "inv019_local_codes_verified": "19/19"
+        "inv019_local_codes_verified": "19/19",
+        "v101_exact_2bga_codes": 3,
+        "ak3_cap30_peak_lb": 31,
+        "ak3_cap30_classes": 590961228
       }
     },
     "05_boolean_bent8_and_circuits": {
@@ -85,20 +89,24 @@
         "keccak_chi5_tc7_ok": true
       }
     },
-    "06_lean4_47_formal_spines": {
+    "06_lean4_49_formal_spines": {
       "pass": true,
       "info": {
-        "modules_passed": 47,
+        "modules_passed": 49,
         "modules_failed": 0,
-        "total_decls": 1548,
+        "total_decls": 1635,
         "failures": []
       }
     },
     "07_pdf_and_metadata": {
       "pass": true,
       "info": {
-        "zenodo_version": "1.0.0",
-        "pdf_bytes": 683534
+        "zenodo_version": "1.0.1",
+        "pdf_bytes": 754146,
+        "standalone_papers": [
+          "PAPER_A_ANDREWS_CURTIS_35_FAMILIES.md",
+          "PAPER_B_KANAMORI_MCALOON_LEAN4.md"
+        ]
       }
     }
   }

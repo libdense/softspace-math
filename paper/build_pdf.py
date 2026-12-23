@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the print-ready Dense-Plates Archival PDF for softspace-math v1.0.0.
+Build the print-ready Dense-Plates Archival PDF for softspace-math v1.0.1.
 Zero assert statements (safe under `python3 -B -O`).
 """
 
@@ -18,8 +18,8 @@ PAPER_DIR = Path(__file__).resolve().parent
 CSS_PATH = PAPER_DIR / "dense_plates_preprint.css"
 MD_PATH = PAPER_DIR / "SOFTSPACE_MATH_PREPRINT.md"
 COVER_SVG = PAPER_DIR / "plates" / "cover_centerpiece.svg"
-HTML_OUT = PAPER_DIR / "softspace_math_preprint_v1.0.0.html"
-PDF_OUT = PAPER_DIR / "softspace_math_preprint_v1.0.0.pdf"
+HTML_OUT = PAPER_DIR / "softspace_math_preprint_v1.0.1.html"
+PDF_OUT = PAPER_DIR / "softspace_math_preprint_v1.0.1.pdf"
 
 
 def data_uri_for(path: Path) -> str:
@@ -47,6 +47,10 @@ def render_inline_math(expr: str) -> str:
         (r"\mapsto", "↦"),
         (r"\to", "→"),
         (r"\times", "×"),
+        (r"\cdot", "·"),
+        (r"\quad", "\u2003"),
+        (r"\text{and}", "and"),
+        (r"\text{ and }", " and "),
         (r"\rtimes", "⋊"),
         (r"\le", "≤"),
         (r"\ge", "≥"),
@@ -75,7 +79,7 @@ def render_inline_math(expr: str) -> str:
     for a, b in rep:
         s = s.replace(a, b)
     s = re.sub(r"\^\{([^}]+)\}", r"<sup>\1</sup>", s)
-    s = re.sub(r"\^([A-Za-z0-9#+-σ]+)", r"<sup>\1</sup>", s)
+    s = re.sub(r"\^([A-Za-z0-9#+σ-]+)", r"<sup>\1</sup>", s)
     s = re.sub(r"_\{([^}]+)\}", r"<sub>\1</sub>", s)
     s = re.sub(r"_([A-Za-z0-9σ]+)", r"<sub>\1</sub>", s)
     s = s.replace("{", "").replace("}", "")
@@ -318,9 +322,9 @@ def build_html() -> str:
 
 <article class="preprint">
   <header class="title-banner">
-    <p class="kicker">aquarius lab research monograph &middot; v1.0.0</p>
+    <p class="kicker">aquarius lab research monograph &middot; v1.0.1</p>
     <h1>softspace-math: computer-assisted proofs, constructive bounds, and pure-kernel lean 4.37.1 certificates</h1>
-    <p class="subtitle">47 standalone lean 4.37.1 proof modules (1,548 declarations, 0 sorry, 0 custom axioms) and 58 independently replayed constructive witnesses</p>
+    <p class="subtitle">49 standalone lean 4.37.1 proof modules (1,635 declarations, 0 sorry, 0 custom axioms) and 60 independently replayed constructive witnesses</p>
     <p class="authors"><strong>aquarius lab</strong> &middot; <strong>merlin numa</strong> (aquarius lab)</p>
     <div class="meta-links">
       <a href="https://aquariuslab.org/">aquariuslab.org</a>

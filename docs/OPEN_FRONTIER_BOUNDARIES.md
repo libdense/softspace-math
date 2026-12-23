@@ -1,22 +1,26 @@
-# open frontier boundaries and epistemic scope
+# open frontier boundaries, literature priority, and epistemic scope
 
-Every mathematical result in `softspace-math` separates **proved** statements from **certified finite witnesses** and **open frontiers**. The items below remain open and are documented explicitly to prevent overclaiming:
+Every mathematical result in `softspace-math` (`v1.0.1`) separates **proved** statements from **certified finite witnesses** and **open frontiers**, with explicit citations to prior published results so there is zero overclaiming.
 
 1. **andrews-curtis conjecture:**
-   - rank-2 trivialization of `AK(3)` remains open (our exhaustive census proves strict rank-2 peak `>= 25` through total length `24`).
-   - `C(5) = <X^2 Y^5 x y^4, X Y^3 X^2 Y>`, `P_6(4) ~ P_6(4)^sigma`, `P_6(5) ~ P_6(5)^sigma`, `D(5)`, `D(6)`, `P_2(3) ~ P_6(3)`, and `4` holdouts of `S(4, 6)` remain open (`2.61b+` combined search evaluations logged).
-2. **kanamori-mcaloon `g(4, 5)`:**
-   - the exact value of `g(4, 5)` remains narrowed to the 11-integer interval `179 <= g(4, 5) <= 189`.
-3. **fast matrix multiplication:**
+   - **prior literature comparison:** Zhang, Zhou, George, Gukov, and Anandkumar (NeurIPS 2025) proved three infinite Miller-Schupp subfamilies (`MS(1, w)`, `MS(n, y^-1 x y x^-1)`, and `MS(2, y^-k x^-1 y x y)`). Our `35` pure-kernel `lean 4.37.1` infinite families (`60` universal theorems) overlap NeurIPS 2025 on only a single specialization (`Family 1` at `k = 1, a = 1`), leaving **`34/35` families strictly beyond NeurIPS 2025**.
+   - **`AK(3)` rank-2 peak lower bound:** our exhaustive `D_4`-invariant closure through total relator length `30` (`590,961,228` canonical classes, `73,876,424` `D_4` orbits, depth `156`) proves strict rank-2 trivialization (or any length `< 13` presentation) requires peak length `>= 31`, advancing `+5` full length layers (`106.2x` larger exact closure) beyond the November 2026 cap-25 preprint (`aixiv.online/abs/2611.00756`). Rank-2 trivialization of `AK(3)` itself remains open.
+   - **open individual instances:** `C(5) = <X^2 Y^5 x y^4, X Y^3 X^2 Y>`, `P_6(4) ~ P_6(4)^sigma`, `P_6(5) ~ P_6(5)^sigma`, `D(5)`, `D(6)`, `P_2(3) ~ P_6(3)`, and `4` holdouts of `S(4, 6)` remain open (`2.61b+` evaluations logged across multi-heuristic and bidirectional runs).
+2. **kanamori-mcaloon `g(4, 5)` and `g(4, 6)`:**
+   - `g(4, 5)` remains narrowed to the 11-integer window `179 <= g(4, 5) <= 189` (and `361 <= g(4, 6) <= 413` via caicedo's doubling recurrence mechanized in `KanamoriMcAloonG45.lean`).
+   - a `71.60`-billion-evaluation gpu search (`37.44b` from `f178` plus `34.16b` fresh-basin climbs from `N = 164` and `N = 170`) reached `best_viols = 1` at the frontier without crossing to `0` violations (`OPEN_FRONTIER_PROGRESS`), and caicedo 2-row dynamic programming confirms `N = 188` admits only a single surviving row-5 cardinality profile `A = (4, 5, 6, 7, 7)`.
+3. **quantum error correction:**
+   - **prior literature priority:** the weight-8 parameters `[[128, 16, 12]]` (`eta = 18.00`) have prior precedent in `arXiv:2606.17268`. Our `v1.0.1` contribution goes strictly beyond `eta = 18.00` via exact-proved **`C_10 x C_6 [[120, 18, 12]]`** (`w = 8`, girth `>= 6`, `eta = 108/5 = 21.60` at smaller block length `120 < 128`) and **`C_14 x C_6 [[168, 22, 12]]`** (`w = 8`, girth `>= 6`, `eta = 132/7 = 18.86`), alongside non-abelian `D_8 x C_4 [[128, 16, 12]]` (`eta = 18.00`), bringing our total exact-distance certified corpus to `38` codes plus `BB_90_8_10` and `BB_72_12_6`.
+   - larger local and frontier codes (`C_12 x C_6 [[144, 14, 12..14]]`, `C_15 x C_5 [[150, 18, 11..14]]`, `C_14 x C_6 [[168, 20, 11..14]]`, `A1 [[489, 8, <=20]]`, `A2 [[648, 18, <=22]]`, `A2 [[800, 8, <=21]]`, `BB [[392, 12, <=31]]`) report explicit proven lower bounds (`d_lb`) paired with upper-bound witnesses (`d_ub`); exact closure of those larger distances remains open.
+   - planar hole-punctured rotated surface lattices with `g_2d > 1.00` at `d >= 15` inside `n <= 1,000` are proved impossible (`L >= 3d + 1 = 46 => n > 2,000`).
+4. **fast matrix multiplication:**
+   - **prior literature priority:** the headline bilinear ranks `<3,4,5> = 48`, `<4,4,4> = 49`, and `<4,4,5>_F2 = 63` have established precedents in the Lille FMM catalog (`fmm.univ-lille.fr/3x4x5.html`) and AlphaTensor. Our contribution here consists of independent zero-seed gpu discovery (`163.15b` cumulative flips across `v1.0.0` and `v1.0.1`), exact mod-4 hensel lifting to strictly ternary `{-1, 0, +1}` integer schemes universally proved `forall A, B` in pure-kernel `lean 4.37.1`, and additive sparsity reductions (`<5,5,5>_Z`: `968` adds; `<4,4,4>_F2`: `168` xors).
    - beating `<4,4,4> <= 47`, `<3,4,5> <= 47`, `<4,4,5> <= 62`, or `<3,3,3> <= 22` from zero seeds remains open.
-4. **quantum error correction:**
-   - exact distances are proved via multi-orbit `mitm` for `35` codes (`n <= 192` CSS and `n <= 64` non-CSS) plus `BB_90_8_10` and `BB_72_12_6`. Larger local codes (`A1 [[489, 8, <=20]]`, `A2 [[648, 18, <=22]]`, `A2 [[800, 8, <=21]]`, `BB [[392, 12, <=31]]`) carry upper-bound distances (`d <= d_ub`) paired with proven lower brackets (`d_lb`); exact distance closure at those block lengths requires external exact integer linear programming.
-   - planar hole-punctured rotated surface lattices with `g_2d > 1.00` at `d >= 15` inside `n <= 1,000` are proved impossible (`L >= 3d + 1 = 46 => n > 2,000`), leaving non-planar or twisted-boundary constructions as the open route.
 5. **boolean functions & s-boxes:**
    - finding a new `8`-bit bijective apn permutation (`delta_F = 2`, `n = 8`) remains open; we certify `delta = 2` non-bijective apn on `n = 8`, `delta = 2` bijective apn on `n = 7`, and `delta = 4, NL = 112` bijections on `n = 8`.
    - `GF32_x7` (`TC = 10`) and `hwb5` (`TC = 8`) reached nonlinear residual `3` and `2` on our 5-bit gpu synthesizer and remain open for direct zero-seed synthesis.
 6. **conway's 99-graph & mathematical physics:**
-   - existence or non-existence of `srg(99, 14, 1, 2)` remains open (our `f = 1` order-2 search covered `106.64m` nodes across all `11` canonical `N(0+)` matchings with `0` completions, and order-3 `T = 27` is eliminated).
+   - existence or non-existence of `srg(99, 14, 1, 2)` remains open (`128.63m` cumulative `f = 1` order-2 branch-and-bound nodes across all `11` canonical `N(0+)` matchings with `0` completions; order-3 `T = 27` is eliminated).
    - all 4d lattice yang-mills mass-gap proofs apply strictly to strong-coupling finite subgroups (`2T(24)`, `2O(48)`, `2I(120)`) and strong-coupling lattice `SU(3)`, **not** the continuum clay millennium problem.
    - 3d ising, amplituhedron, sparse syk, and eft-hedron certificates apply strictly to their stated finite-cell / finite-`N` / single-null regimes.
    - druzkowski cubic-linear inversions, pillai/baker modular obstructions, and busy beaver ctl deciders do not resolve the global jacobian conjecture or `BB(6)`.

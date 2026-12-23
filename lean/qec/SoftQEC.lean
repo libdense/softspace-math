@@ -4,6 +4,7 @@ import SoftQEC.Groups
 import SoftQEC.FederationAndIPR10
 import SoftQEC.LocalityAndBounds
 import SoftQEC.CodeCerts
+import SoftQEC.V101CodeCerts
 import SoftQEC.Phase5CavityMitm
 
 /-

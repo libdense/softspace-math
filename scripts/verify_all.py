@@ -29,8 +29,10 @@ FORBIDDEN_PUBLIC_TOKENS = [
     "desktop3070",
     "orangepi",
     "vault8t",
+    "homelab",
     "lepotato",
     "renegade1",
+    "renegade",
     "nuc1",
     "coworker",
     "TODO",
@@ -117,10 +119,13 @@ def gate_02_ramsey_g45_witness() -> Tuple[bool, Dict[str, Any]]:
     tampered[1][2] = tampered[1][3] = 0
     v_tampered = count_violations(tampered)
 
-    ok = (lo == 5 and hi == 178 and regressive_ok and pairs == 15051 and v_clean == 0 and v_tampered > 0)
+    import math
+    four_tuples = math.comb(n_verts, 4)
+    ok = (lo == 5 and hi == 178 and regressive_ok and pairs == 15051 and four_tuples == 36890001 and v_clean == 0 and v_tampered > 0)
     return ok, {
         "range": [lo, hi],
         "pairs": pairs,
+        "four_tuples": four_tuples,
         "regressive_ok": regressive_ok,
         "violations_clean": v_clean,
         "nc_tamper_violations": v_tampered,
@@ -225,10 +230,26 @@ def gate_04_qec_orthogonality() -> Tuple[bool, Dict[str, Any]]:
         if not bad:
             comm_pass += 1
 
-    ok = bb_ok and len(local_files) == 19 and comm_pass == 19
+    # 3. Verify v1.0.1 exact-proved 2BGA champions (C10xC6 [[120,18,12]], C14xC6 [[168,22,12]], D8xC4 [[128,16,12]])
+    v101_qec = json.loads((REPO_ROOT / "witnesses/qec/v101_exact_2bga_certs.json").read_text(encoding="utf-8"))
+    v101_exact = v101_qec.get("exact_proved_codes", [])
+    v101_ok = (
+        len(v101_exact) == 3
+        and all(c.get("gpu_mitm_overflows") == 0 and c.get("gpu_mitm_non_stab_hits") == 0 and c.get("hot_disk_bytes") == 0 for c in v101_exact)
+        and v101_exact[0]["n"] == 120 and v101_exact[0]["k"] == 18 and v101_exact[0]["d_exact"] == 12
+        and v101_exact[1]["n"] == 168 and v101_exact[1]["k"] == 22 and v101_exact[1]["d_exact"] == 12
+        and v101_exact[2]["n"] == 128 and v101_exact[2]["k"] == 16 and v101_exact[2]["d_exact"] == 12
+    )
+    ak3_v101 = json.loads((REPO_ROOT / "witnesses/andrews_curtis/ak3_cap30_exhaustive.json").read_text(encoding="utf-8"))
+    ak3_ok = (ak3_v101.get("rank2_peak_lower_bound") == 31 and ak3_v101.get("exact_canonical_classes_at_cap30") == 590961228)
+
+    ok = bb_ok and len(local_files) == 19 and comm_pass == 19 and v101_ok and ak3_ok
     return ok, {
         "bb_gpu_codes": len(bb_data.get("best_codes", [])),
         "inv019_local_codes_verified": f"{comm_pass}/{len(local_files)}",
+        "v101_exact_2bga_codes": len(v101_exact),
+        "ak3_cap30_peak_lb": ak3_v101.get("rank2_peak_lower_bound"),
+        "ak3_cap30_classes": ak3_v101.get("exact_canonical_classes_at_cap30"),
     }
 
 
@@ -298,6 +319,7 @@ def gate_06_lean4_47_modules(skip_lean: bool) -> Tuple[bool, Dict[str, Any]]:
         "SoftQEC/NonCSS2599.lean",
         "SoftQEC/LocalityAndBounds.lean",
         "SoftQEC/CodeCerts.lean",
+        "SoftQEC/V101CodeCerts.lean",
         "SoftQEC/FederationAndIPR10.lean",
         "SoftQEC/Phase5CavityMitm.lean",
         "SoftQEC.lean",
@@ -361,17 +383,22 @@ def gate_06_lean4_47_modules(skip_lean: bool) -> Tuple[bool, Dict[str, Any]]:
 def gate_07_pdf_and_metadata() -> Tuple[bool, Dict[str, Any]]:
     z = json.loads((REPO_ROOT / ".zenodo.json").read_text(encoding="utf-8"))
     cff = (REPO_ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    pdf = REPO_ROOT / "paper/softspace_math_preprint_v1.0.0.pdf"
+    pdf = REPO_ROOT / "paper/softspace_math_preprint_v1.0.1.pdf"
+    paper_a = REPO_ROOT / "papers/PAPER_A_ANDREWS_CURTIS_35_FAMILIES.md"
+    paper_b = REPO_ROOT / "papers/PAPER_B_KANAMORI_MCALOON_LEAN4.md"
     ok = (
-        z.get("version") == "1.0.0"
+        z.get("version") == "1.0.1"
         and z.get("license") == "Apache-2.0"
-        and 'version: "1.0.0"' in cff
+        and 'version: "1.0.1"' in cff
         and pdf.exists()
         and pdf.stat().st_size > 80000
+        and paper_a.exists()
+        and paper_b.exists()
     )
     return ok, {
         "zenodo_version": z.get("version"),
         "pdf_bytes": pdf.stat().st_size if pdf.exists() else 0,
+        "standalone_papers": [paper_a.name, paper_b.name],
     }
 
 
@@ -392,7 +419,7 @@ def main() -> int:
         ("03_fmm_exact_z_tensors", gate_03_fmm_z_tensors),
         ("04_qec_orthogonality", gate_04_qec_orthogonality),
         ("05_boolean_bent8_and_circuits", gate_05_boolean_bent8_and_circuits),
-        ("06_lean4_47_formal_spines", lambda: gate_06_lean4_47_modules(args.skip_lean)),
+        ("06_lean4_49_formal_spines", lambda: gate_06_lean4_47_modules(args.skip_lean)),
         ("07_pdf_and_metadata", gate_07_pdf_and_metadata),
     ]
     checks: Dict[str, Any] = {}

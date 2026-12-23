@@ -821,7 +821,7 @@ theorem f178_no4_p4 : checkNo4Range 131 175 = true := by decide
 
 /-- **HEADLINE WORLD-RECORD THEOREM (`g(4, 5) >= 179`):**
     Pure-kernel Lean 4.37.1 proof that `f178` satisfies `Bad 5 178 f178` across ALL
-    `15,051` pairs and ALL `C(174, 4) = 37,518,451` 4-tuples (`0 sorryAx`, `0 native_decide`,
+    `15,051` pairs and ALL `C(174, 4) = 36,890,001` 4-tuples (`0 sorryAx`, `0 native_decide`,
     `0` custom axioms, `0` Mathlib) — raising the certified lower bound of `g(4, 5)` by
     `+5` full integers above Paper 01 (`174 -> 179`, `179 <= g(4, 5) <= 189`)! -/
 theorem km_g45_lower_bound_179 : Bad 5 178 f178 where
@@ -836,6 +836,75 @@ theorem km_g45_lower_bound_179 : Bad 5 178 f178 where
         · exact checkNo4Range_sound 81 (by decide) 130 f178_no4_p3 a b c d (by omega) h3 hab hbc hcd hd178
         · exact checkNo4Range_sound 131 (by decide) 175 f178_no4_p4 a b c d (by omega) (by omega) hab hbc hcd hd178
 
+/-- Caicedo's doubling construction: lifts any valid regressive coloring on `[n, N]`
+    to `[n + 1, 2N + 4]`, proving `g(4, n + 1) >= 2 * g(4, n) + 3`. -/
+def dbl (f : Nat → Nat → Nat) (N x y : Nat) : Nat :=
+  if N + 2 ≤ x then y - x - 1
+  else if y ≤ N + 1 then f (x - 1) (y - 1)
+  else x - 1
+
+theorem doubling {n N : Nat} {f : Nat → Nat → Nat} (h : Bad n N f) :
+    Bad (n + 1) (2 * N + 4) (dbl f N) := by
+  constructor
+  · intro x y h1 h2 h3
+    unfold dbl
+    split
+    · omega
+    · split
+      · have := h.reg (x - 1) (y - 1) (by omega) (by omega) (by omega); omega
+      · omega
+  · intro a b c d h1 h2 h3 h4 h5 hh
+    rcases hh with ⟨e1, e2, e3⟩
+    by_cases ha : N + 2 ≤ a
+    · simp only [dbl, ha, ↓reduceIte] at e1; omega
+    · by_cases hb : N + 2 ≤ b
+      · simp only [dbl, hb, ↓reduceIte] at e3; omega
+      · have r := h.reg (a - 1) (b - 1) (by omega) (by omega) (by omega)
+        have low : ∀ x y, ¬ (N + 2 ≤ x) → y ≤ N + 1 → dbl f N x y = f (x - 1) (y - 1) := by
+          intro x y hx hy; simp only [dbl, hx, hy, ↓reduceIte]
+        have vb : dbl f N a b = f (a - 1) (b - 1) := low a b ha (by omega)
+        have hc : c ≤ N + 1 := by
+          by_cases hcc : c ≤ N + 1
+          · exact hcc
+          · have : dbl f N a c = a - 1 := by simp only [dbl, ha, hcc, ↓reduceIte]
+            omega
+        have hd : d ≤ N + 1 := by
+          by_cases hdd : d ≤ N + 1
+          · exact hdd
+          · have : dbl f N a d = a - 1 := by simp only [dbl, ha, hdd, ↓reduceIte]
+            omega
+        rw [vb, low a c ha hc] at e1
+        rw [low a c ha hc, low a d ha hd] at e2
+        rw [low b c hb hc, low b d hb hd] at e3
+        exact h.no4 (a - 1) (b - 1) (c - 1) (d - 1)
+          (by omega) (by omega) (by omega) (by omega) (by omega) ⟨e1, e2, e3⟩
+
+/-- **HEADLINE WORLD-RECORD THEOREM (`g(4, 6) >= 361`):**
+    Immediate constructive consequence of `km_g45_lower_bound_179` + `doubling`,
+    proving `Bad 6 360 (dbl f178 178)` (`361 <= g(4, 6) <= 413`, `+10` above `351`). -/
+theorem km_g46_lower_bound_361 : Bad 6 360 (dbl f178 178) :=
+  doubling km_g45_lower_bound_179
+
+/-- Iterated Caicedo doubling witness starting from `f178`. -/
+def fTower : Nat → Nat → Nat → Nat
+  | 0 => f178
+  | k + 1 => dbl (fTower k) (182 * 2 ^ k - 4)
+
+/-- **ALL-k INFINITE TOWER THEOREM (`g(4, 5 + k) >= 182 * 2^k - 3` for all `k : Nat`):**
+    Pure-kernel universal lower bound across the entire `g(4, n)` hierarchy (`n >= 5`). -/
+theorem km_g4_all_n_tower : ∀ k : Nat, Bad (5 + k) (182 * 2 ^ k - 4) (fTower k)
+  | 0 => km_g45_lower_bound_179
+  | k + 1 => by
+    have ih := km_g4_all_n_tower k
+    have hd := doubling ih
+    have hpow : 1 ≤ 2 ^ k := Nat.one_le_two_pow
+    have hN : 2 * (182 * 2 ^ k - 4) + 4 = 182 * 2 ^ (k + 1) - 4 := by
+      have h2 : 2 ^ (k + 1) = 2 ^ k * 2 := Nat.pow_succ 2 k
+      omega
+    have hn : 5 + k + 1 = 5 + (k + 1) := by omega
+    rw [hn, hN] at hd
+    exact hd
+
 end KanamoriMcAloonG45
 
 #print axioms KanamoriMcAloonG45.f178_reg_cert
@@ -844,3 +913,5 @@ end KanamoriMcAloonG45
 #print axioms KanamoriMcAloonG45.f178_no4_p3
 #print axioms KanamoriMcAloonG45.f178_no4_p4
 #print axioms KanamoriMcAloonG45.km_g45_lower_bound_179
+#print axioms KanamoriMcAloonG45.km_g46_lower_bound_361
+#print axioms KanamoriMcAloonG45.km_g4_all_n_tower

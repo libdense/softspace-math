@@ -2,7 +2,7 @@
   "title": "softspace-math: computer-assisted proofs, constructive bounds, and pure-kernel lean 4.37.1 certificates across group theory, ramsey theory, bilinear rank, quantum error correction, and discrete geometry",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "Apache-2.0",
   "creators": [
     {
