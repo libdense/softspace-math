@@ -1,0 +1,52 @@
+{
+  "title": "SoftSHA-IPR (R = 43): Coupled Zero-Word Deletion in 43-Round SHA-256 Semi-Free-Start Cryptanalysis (Math, Lean 4.37.1, and Closed glean 0.8.1 World)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "publication_date": "2026-12-24",
+  "creators": [
+    {
+      "name": "Numa, Merlin",
+      "affiliation": "Aquarius Lab"
+    }
+  ],
+  "description": "<p>Archival 2-page technical note presenting the minimal two-line algebraic proof, pure-kernel Lean 4.37.1 formalization (<code>SoftShaIprProofs.lean</code>, Theorems 47–49; 52/52 theorems, 0 sorry, 0 Mathlib, <code>propext</code>/<code>Quot.sound</code> only), and live-verified closed <code>glean 0.8.1</code> reversible world (<code>r43_deletion.lean</code>; <code>closed: true</code>, <code>foreign: []</code>, 68 B, 1/1 <code>strung_nothing</code> Theorem R4, 0 wrong under <code>-DGLEAN_TRUE</code>, 4,096/4,096 exact auto-derived <code>*_back</code> rewinds, SoftspaceOracle v6 10000 bp) for <strong>Coupled Zero-Word Deletion at R = 43</strong> in SHA-256 semi-free-start cryptanalysis.</p><p><strong>Discovery &amp; Bare-Silicon Provenance (HyperFactored-IPR Hybrid SwarmChamber):</strong> Discovered, algebraically pruned, and certified inside the Aquarius Lab <em>HyperFactored-IPR Hybrid SwarmChamber</em> (v3.2 / Phase V, RTX 3070 <code>sm_86</code>: 381.2M raw candidates/s, 131,072&times; lossless GF(2) hull pruning, 0 B GPU stack/spills, 0 FMA, 0 B hot disk; live R=43 32-bit MitM witness in 16.86 ms, 33.8&times;; honest r=64 Obstruction Theorem 1 closure: full SHA-256 remains unbroken). Offline FIPS-180-4 test vectors only.</p>",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "SHA-256",
+    "semi-free-start cryptanalysis",
+    "coupled zero-word deletion",
+    "Lean 4",
+    "glean",
+    "reversible computing",
+    "HyperFactored-IPR Hybrid SwarmChamber",
+    "softspace",
+    "formal verification",
+    "Aquarius Lab"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25614284",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://datatracker.ietf.org/doc/html/draft-lmtlssss-glean",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2612.35824",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/colonytech/glean",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Offline FIPS-180-4 vectors only. Includes the 2-page archival PDF, source HTML, original SHA-256 coupled tap-arch centerpiece SVG, closed glean 0.8.1 world + C11 verifier + seal receipt, bare-silicon RTX 3070 sm_86 receipt JSON, and SHA256SUMS.txt."
+}

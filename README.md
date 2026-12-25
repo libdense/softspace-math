@@ -17,6 +17,7 @@
   <a href="paper/softspace_math_preprint_v1.0.1.pdf">monograph pdf (v1.0.1)</a> ·
   <a href="papers/PAPER_A_ANDREWS_CURTIS_35_FAMILIES.md">paper a (andrews-curtis)</a> ·
   <a href="papers/PAPER_B_KANAMORI_MCALOON_LEAN4.md">paper b (kanamori-mcaloon)</a> ·
+  <a href="papers/softsha_ipr_r43/softsha_ipr_r43_coupled_zero_word_deletion_v1.0.0.pdf">softsha-ipr (r = 43) pdf</a> ·
   <a href="docs/TOPICS_AND_THEOREMS.md">theorem index</a> ·
   <a href="docs/OPEN_FRONTIER_BOUNDARIES.md">open boundaries</a> ·
   <a href="LICENSE">apache-2.0</a>
@@ -55,6 +56,7 @@ Sections and entries below are ordered by mathematical significance, with strict
 | **5. boolean functions, circuits & coding** | exact minimal ancilla-free toffoli counts for `17` `F_2^4` s-boxes, optimal `TC = 7` for 5-bit `keccak chi` & `ascon`, power-map sign theorem `sgn(x^d on F_32) = (d/31)`, `5/5` 5-qubit `clifford+t` unitaries; `34` strictly `EA`-inequivalent 8-variable bent functions (`31` proved `non-M#`, `9` self-dual) + `15`-member `non-M#` clique yielding `16` mubs in `C^256`; `u58` banded ribbon `1.04x` (`8.40 b/key`) & optimal `GF(256)` `[19, 12, 5]` lrc | **certified** | `witnesses/boolean_circuits/` |
 | **6. conway 99-graph, gauge theory & formal atlas** | conway 99-graph order-3 `T = 27` elimination + `21` `lean 4.37.1` order-2 (`|Aut| = 2`) obstruction theorems (mod-7 law, `f = 1` rigidity, `Tr(Q^2) = 791`); finite-subgroup 4d lattice yang-mills mass-gap proofs (`SU(3)`, `2T(24)`, `2O(48)`, `2I(120)`); finite-cell 3d ising, amplituhedron bcfw, syk, and eft-hedron proofs; `h_3(O)`/`E_6`, fake monster, `2^12:M_24` leech, golay `759` octads, quintic calabi-yau `n_1..n_16`, rank-3 matroid hodge-riemann, druzkowski deg-9/27 inversions, and formal counterexamples disproving naive sheaf belief-gluing and discrete ollivier-ricci monotonicity | **proved** | `lean/conway99/` (`2` files, `23` decls), `lean/physics_and_atlas/` (`21` files, `288` decls) |
 | **7. fast matrix multiplication (independent constructions)** | zero-seed gpu flip-graph engine (`163.15b` cumulative flips, `0` residual) plus exact mod-4 hensel lifting to strictly ternary `{-1, 0, +1}` integer (`Z`) schemes matching known rank records (`<3,4,5>_Z = 48` with `295` adds, `<4,4,4>_Z = 49` with `315` adds, `<4,4,5>_F2 = 63`) universally proved `forall A, B` in `lean 4.37.1`; `<5,5,5>_Z` sparsity `1,187 -> 968`; `<4,4,4>_F2` sparsity `178 -> 168` xors; `18`-tensor mod-4 lifting obstruction audit | **proved** | `lean/fmm/` (`2` files, `30` decls), `witnesses/fmm/` |
+| **8. sha-256 sfs cryptanalysis (`softsha-ipr`, `r = 43`)** | coupled zero-word deletion at `r = 43` (`k = 28`, `p = 6`, `dW[12] = 0 => dW[11] = 0 /\ dW[10] = -delta mod 2^32`), Stage-4 prefix bound (`R <= 52`), and `131,072x` lossless GF(2) hull pruning (`2048x * 64x`); bare-silicon RTX 3070 `sm_86` `381.2M` raw cands/s, live `r = 43` 32-bit MitM witness in `16.86 ms` (`33.8x`), honest `r = 64` Obstruction Theorem 1 closure (full SHA-256 unbroken); 2-page Zenodo technical note + closed `glean 0.8.1` world (`68 B`, `1/1` `strung_nothing`, `0` wrong under `-DGLEAN_TRUE`) | **proved** | `lean/cryptanalysis/SoftShaIprProofs.lean` (`52` decls), `papers/softsha_ipr_r43/` |
 
 ---
 
@@ -89,8 +91,9 @@ softspace-math/
 │   ├── search_and_qmc/       # 1 module, 651 decls (Lyapunov IPR, anytime stopping, Feistel)
 │   ├── fmm/                  # 2 modules, 30 decls (<3,4,5>_Z=48, <4,4,4>_Z=49, BB144 CSS)
 │   ├── conway99/             # 2 modules, 23 decls (|Aut|=2 mod-7 law, f=1 rigidity, Tr(Q^2)=791)
+│   ├── cryptanalysis/        # 1 module, 52 decls (SoftSHA-IPR R=43 coupled zero-word deletion, r=64 obstruction)
 │   └── physics_and_atlas/    # 21 modules, 288 decls (YM mass gap, Ising/BCFW/SYK/EFT, E_6, Leech, CY, Matroid)
-├── papers/                   # standalone arXiv-ready manuscripts (Paper A: Andrews-Curtis, Paper B: Kanamori-McAloon)
+├── papers/                   # standalone manuscripts (Paper A, Paper B) + softsha_ipr_r43/ (2-page Zenodo PDF & glean world)
 ├── witnesses/                # 60 compact constructive certificates (AC, AK(3) cap-30, Ramsey, QEC, FMM, Bent-8)
 ├── docs/                     # theorem index, verification guide, honest open boundaries
 ├── paper/                    # dense-plates research monograph pdf (v1.0.1) + reproducible builder

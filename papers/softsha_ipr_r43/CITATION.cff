@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this proof, Lean 4.37.1 formalization, or closed glean 0.8.1 world, please cite it as below."
+type: report
+title: "SoftSHA-IPR (R = 43): Coupled Zero-Word Deletion in 43-Round SHA-256 Semi-Free-Start Cryptanalysis (Math, Lean 4.37.1, and Closed glean 0.8.1 World)"
+version: 1.0.0
+date-released: 2026-12-24
+license: Apache-2.0
+authors:
+  - family-names: Numa
+    given-names: Merlin
+    affiliation: Aquarius Lab
+url: "https://aquariuslab.org/"
+keywords:
+  - SHA-256
+  - semi-free-start cryptanalysis
+  - coupled zero-word deletion
+  - Lean 4
+  - glean
+  - reversible computing
+  - HyperFactored-IPR Hybrid SwarmChamber
+  - softspace
